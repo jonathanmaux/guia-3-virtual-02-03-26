@@ -1,0 +1,20 @@
+real nota1, nota2, nota3, promedio
+
+Inicio
+
+    	escriba "nota 1: "
+    	lea nota1
+    	escriba "nota 2: "
+	lea nota2
+	escriba "nota 3: "
+	lea nota3
+	
+	promedio<- (nota1 + nota2 + nota3) / 3
+
+	si (promedio >= 3.5) entonces 
+		escriba "Felicidades.. pasaste con un promedio de: ", promedio
+	sino
+		escriba "perdiste con un promedio de: ", promedio
+	fin si
+
+Fin
